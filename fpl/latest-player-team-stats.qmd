@@ -1,0 +1,101 @@
+---
+title: "Latest Player & Team Stats"
+format:
+  html:
+    theme: none
+    css: ../style.css
+---
+
+## Teams
+
+*Team notes to follow.*
+
+![](images/odds.png){fig-alt="Premier League betting odds" width="100%" loading="lazy"}
+
+![](images/attacking.png){fig-alt="Premier League team attacking statistics" width="100%" loading="lazy"}
+
+![](images/defending.png){fig-alt="Premier League team defending statistics" width="100%" loading="lazy"}
+
+![](images/points.png){fig-alt="Premier League team points" width="100%" loading="lazy"}
+
+*Fixture notes to follow.*
+
+![](images/matchforecasts.png){fig-alt="Premier League match forecasts" width="100%" loading="lazy"}
+
+![](images/chances.png){fig-alt="Premier League fixture probabilities" width="100%" loading="lazy"}
+
+![](images/heatmap_fdr.png){fig-alt="Fixture difficulty heatmap" width="100%" loading="lazy"}
+
+![](images/heatmap_shortrun.png){fig-alt="Short-run fixture heatmap" width="100%" loading="lazy"}
+
+![](images/heatmap_shortrun_cs.png){fig-alt="Short-run clean sheet heatmap" width="100%" loading="lazy"}
+
+![](images/teamform.png){fig-alt="Premier League team form" width="100%" loading="lazy"}
+
+![](images/fantasypts.png){fig-alt="Fantasy points by Premier League team" width="100%" loading="lazy"}
+
+![](images/topteam_points.png){fig-alt="Highest-scoring teams for fantasy points" width="100%" loading="lazy"}
+
+![](images/worstteam_points.png){fig-alt="Lowest-scoring teams for fantasy points" width="100%" loading="lazy"}
+
+## Players
+
+*Player notes to follow.*
+
+![](images/fpl_xg_last6gw.png){fig-alt="Expected goals and expected goals conceded over the last six gameweeks" width="100%" loading="lazy"}
+
+![](images/fpl_xg_season.png){fig-alt="Season-to-date expected goals and expected goals conceded" width="100%" loading="lazy"}
+
+![](images/form_snapshot_table.png){fig-alt="Player form snapshot" width="100%" loading="lazy"}
+
+![](images/top_player_contributions.png){fig-alt="Top player contributions" width="100%" loading="lazy"}
+
+![](images/t50choices.png){fig-alt="Player choices among the top 50 FPL managers" width="100%" loading="lazy"}
+
+![](images/popular.png){fig-alt="Popular FPL transfers in" width="100%" loading="lazy"}
+
+![](images/unpopular.png){fig-alt="Popular FPL transfers out" width="100%" loading="lazy"}
+
+![](images/gkp_tab.png){fig-alt="Recent goalkeeper points" width="100%" loading="lazy"}
+
+![](images/def_tab.png){fig-alt="Recent defender points" width="100%" loading="lazy"}
+
+![](images/mid_tab.png){fig-alt="Recent midfielder points" width="100%" loading="lazy"}
+
+![](images/fwd_tab.png){fig-alt="Recent forward points" width="100%" loading="lazy"}
+
+![](images/players_best_gkp.png){fig-alt="Top-scoring goalkeepers" width="100%" loading="lazy"}
+
+![](images/players_best_def.png){fig-alt="Top-scoring defenders" width="100%" loading="lazy"}
+
+![](images/players_best_mid.png){fig-alt="Top-scoring midfielders" width="100%" loading="lazy"}
+
+![](images/players_best_fwd.png){fig-alt="Top-scoring forwards" width="100%" loading="lazy"}
+
+![](images/topvalue.png){fig-alt="Best-value FPL players" width="100%" loading="lazy"}
+
+![](images/topvaluegkp.png){fig-alt="Best-value goalkeepers" width="100%" loading="lazy"}
+
+![](images/topvaluedef.png){fig-alt="Best-value defenders" width="100%" loading="lazy"}
+
+![](images/topvaluemid.png){fig-alt="Best-value midfielders" width="100%" loading="lazy"}
+
+![](images/topvaluefwd.png){fig-alt="Best-value forwards" width="100%" loading="lazy"}
+
+*Expected points notes to follow.*
+
+![](images/actualexpected.png){fig-alt="Actual and expected player points" width="100%" loading="lazy"}
+
+![](images/player_xstats.png){fig-alt="Player expected statistics" width="100%" loading="lazy"}
+
+![](images/greatexpectations.png){fig-alt="Player expectations" width="100%" loading="lazy"}
+
+![](images/haulsprobW.png){fig-alt="Estimated chances of an FPL haul" width="100%" loading="lazy"}
+
+![](images/doubledigits.png){fig-alt="Double-digit FPL scores" width="100%" loading="lazy"}
+
+![](images/teamdd.png){fig-alt="Double-digit FPL scores by team" width="100%" loading="lazy"}
+
+![](images/playerpts.png){fig-alt="FPL player points" width="100%" loading="lazy"}
+
+![](images/ddrisk_tab.png){fig-alt="Double-digit score risk table" width="100%" loading="lazy"}
