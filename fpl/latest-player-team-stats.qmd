@@ -3,109 +3,72 @@ title: "Latest Player & Team Stats"
 subtitle: "Source data from official FPL website"
 format:
   html:
-    fig-width: 10
     toc: false
     number-sections: false
-    code-fold: true
     code-tools:
       source: true
       toggle: false
       caption: none
-    embed-resources: true
+    embed-resources: false
     css: ../style.css
     theme: ""
-execute:
-  echo: false
-  warning: false
-  message: false
 ---
 
 [← Back to Home](../index.html){.backlink}
+
 ---
+
+<style>
+.fpl-stats img { display: block; width: 100%; height: auto; margin-bottom: 1rem; }
+</style>
+
+::: {.fpl-stats}
 
 ## Teams & Fixtures Data
 
-![](images/odds.png){fig-alt="Premier League betting odds" width="100%" loading="lazy"}
-
-![](images/attacking.png){fig-alt="Premier League team attacking statistics" width="100%" loading="lazy"}
-
-![](images/defending.png){fig-alt="Premier League team defending statistics" width="100%" loading="lazy"}
-
-![](images/points.png){fig-alt="Premier League team points" width="100%" loading="lazy"}
-
-![](images/matchforecasts.png){fig-alt="Premier League match forecasts" width="100%" loading="lazy"}
-
-![](images/chances.png){fig-alt="Premier League fixture probabilities" width="100%" loading="lazy"}
-
-![](images/heatmap_fdr.png){fig-alt="Fixture difficulty heatmap" width="100%" loading="lazy"}
-
-![](images/heatmap_shortrun.png){fig-alt="Short-run fixture heatmap" width="100%" loading="lazy"}
-
-![](images/heatmap_shortrun_cs.png){fig-alt="Short-run clean sheet heatmap" width="100%" loading="lazy"}
-
-![](images/teamform.png){fig-alt="Premier League team form" width="100%" loading="lazy"}
-
-![](images/fantasypts.png){fig-alt="Fantasy points by Premier League team" width="100%" loading="lazy"}
-
-![](images/topteam_points.png){fig-alt="Highest-scoring teams for fantasy points" width="100%" loading="lazy"}
-
-![](images/worstteam_points.png){fig-alt="Lowest-scoring teams for fantasy points" width="100%" loading="lazy"}
+<img src="images/odds.png" alt="Premier League betting odds" loading="lazy">
+<img src="images/attacking.png" alt="Premier League team attacking statistics" loading="lazy">
+<img src="images/defending.png" alt="Premier League team defending statistics" loading="lazy">
+<img src="images/points.png" alt="Premier League team points" loading="lazy">
+<img src="images/matchforecasts.png" alt="Premier League match forecasts" loading="lazy">
+<img src="images/chances.png" alt="Premier League fixture probabilities" loading="lazy">
+<img src="images/heatmap_fdr.png" alt="Fixture difficulty heatmap" loading="lazy">
+<img src="images/heatmap_shortrun.png" alt="Short-run fixture heatmap" loading="lazy">
+<img src="images/heatmap_shortrun_cs.png" alt="Short-run clean sheet heatmap" loading="lazy">
+<img src="images/teamform.png" alt="Premier League team form" loading="lazy">
+<img src="images/fantasypts.png" alt="Fantasy points by Premier League team" loading="lazy">
+<img src="images/topteam_points.png" alt="Highest-scoring teams for fantasy points" loading="lazy">
+<img src="images/worstteam_points.png" alt="Lowest-scoring teams for fantasy points" loading="lazy">
+<img src="images/fpl_xg_last6gw.png" alt="Expected goals and expected goals conceded over the last six gameweeks" loading="lazy">
+<img src="images/fpl_xg_season.png" alt="Season-to-date expected goals and expected goals conceded" loading="lazy">
 
 ## Players Data
 
+<img src="images/form_snapshot_table.png" alt="Player form snapshot" loading="lazy">
+<img src="images/top_player_contributions.png" alt="Top player contributions" loading="lazy">
+<img src="images/t50choices.png" alt="Player choices among the top 50 FPL managers" loading="lazy">
+<img src="images/popular.png" alt="Popular FPL transfers in" loading="lazy">
+<img src="images/unpopular.png" alt="Popular FPL transfers out" loading="lazy">
+<img src="images/gkp_tab.png" alt="Recent goalkeeper points" loading="lazy">
+<img src="images/def_tab.png" alt="Recent defender points" loading="lazy">
+<img src="images/mid_tab.png" alt="Recent midfielder points" loading="lazy">
+<img src="images/fwd_tab.png" alt="Recent forward points" loading="lazy">
+<img src="images/players_best_gkp.png" alt="Top-scoring goalkeepers" loading="lazy">
+<img src="images/players_best_def.png" alt="Top-scoring defenders" loading="lazy">
+<img src="images/players_best_mid.png" alt="Top-scoring midfielders" loading="lazy">
+<img src="images/players_best_fwd.png" alt="Top-scoring forwards" loading="lazy">
+<img src="images/topvalue.png" alt="Best-value FPL players" loading="lazy">
+<img src="images/topvaluegkp.png" alt="Best-value goalkeepers" loading="lazy">
+<img src="images/topvaluedef.png" alt="Best-value defenders" loading="lazy">
+<img src="images/topvaluemid.png" alt="Best-value midfielders" loading="lazy">
+<img src="images/topvaluefwd.png" alt="Best-value forwards" loading="lazy">
+<img src="images/actualexpected.png" alt="Actual and expected player points" loading="lazy">
+<img src="images/player_xstats.png" alt="Player expected statistics" loading="lazy">
+<img src="images/greatexpectations.png" alt="Player expectations" loading="lazy">
+<img src="images/hauls_probW.png" alt="Estimated chances of an FPL haul" loading="lazy">
+<img src="images/doubledigits.png" alt="Double-digit FPL scores" loading="lazy">
+<img src="images/teamdd.png" alt="Double-digit FPL scores by team" loading="lazy">
+<img src="images/playerpts.png" alt="FPL player points" loading="lazy">
+<img src="images/ddrisk_tab.png" alt="Double-digit score risk table" loading="lazy">
 
-![](images/fpl_xg_last6gw.png){fig-alt="Expected goals and expected goals conceded over the last six gameweeks" width="100%" loading="lazy"}
-
-![](images/fpl_xg_season.png){fig-alt="Season-to-date expected goals and expected goals conceded" width="100%" loading="lazy"}
-
-![](images/form_snapshot_table.png){fig-alt="Player form snapshot" width="100%" loading="lazy"}
-
-![](images/top_player_contributions.png){fig-alt="Top player contributions" width="100%" loading="lazy"}
-
-![](images/t50choices.png){fig-alt="Player choices among the top 50 FPL managers" width="100%" loading="lazy"}
-
-![](images/popular.png){fig-alt="Popular FPL transfers in" width="100%" loading="lazy"}
-
-![](images/unpopular.png){fig-alt="Popular FPL transfers out" width="100%" loading="lazy"}
-
-![](images/gkp_tab.png){fig-alt="Recent goalkeeper points" width="100%" loading="lazy"}
-
-![](images/def_tab.png){fig-alt="Recent defender points" width="100%" loading="lazy"}
-
-![](images/mid_tab.png){fig-alt="Recent midfielder points" width="100%" loading="lazy"}
-
-![](images/fwd_tab.png){fig-alt="Recent forward points" width="100%" loading="lazy"}
-
-![](images/players_best_gkp.png){fig-alt="Top-scoring goalkeepers" width="100%" loading="lazy"}
-
-![](images/players_best_def.png){fig-alt="Top-scoring defenders" width="100%" loading="lazy"}
-
-![](images/players_best_mid.png){fig-alt="Top-scoring midfielders" width="100%" loading="lazy"}
-
-![](images/players_best_fwd.png){fig-alt="Top-scoring forwards" width="100%" loading="lazy"}
-
-![](images/topvalue.png){fig-alt="Best-value FPL players" width="100%" loading="lazy"}
-
-![](images/topvaluegkp.png){fig-alt="Best-value goalkeepers" width="100%" loading="lazy"}
-
-![](images/topvaluedef.png){fig-alt="Best-value defenders" width="100%" loading="lazy"}
-
-![](images/topvaluemid.png){fig-alt="Best-value midfielders" width="100%" loading="lazy"}
-
-![](images/topvaluefwd.png){fig-alt="Best-value forwards" width="100%" loading="lazy"}
-
-![](images/actualexpected.png){fig-alt="Actual and expected player points" width="100%" loading="lazy"}
-
-![](images/player_xstats.png){fig-alt="Player expected statistics" width="100%" loading="lazy"}
-
-![](images/greatexpectations.png){fig-alt="Player expectations" width="100%" loading="lazy"}
-
-![](images/hauls_probW.png){fig-alt="Estimated chances of an FPL haul" width="100%" loading="lazy"}
-
-![](images/doubledigits.png){fig-alt="Double-digit FPL scores" width="100%" loading="lazy"}
-
-![](images/teamdd.png){fig-alt="Double-digit FPL scores by team" width="100%" loading="lazy"}
-
-![](images/playerpts.png){fig-alt="FPL player points" width="100%" loading="lazy"}
-
-![](images/ddrisk_tab.png){fig-alt="Double-digit score risk table" width="100%" loading="lazy"}
+:::
