@@ -1,14 +1,29 @@
 ---
 title: "Latest Player & Team Stats"
+subtitle: "Source data from official FPL website"
 format:
   html:
-    theme: none
+    fig-width: 10
+    toc: false
+    number-sections: false
+    code-fold: true
+    code-tools:
+      source: true
+      toggle: false
+      caption: none
+    embed-resources: true
     css: ../style.css
+    theme: ""
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
 
-## Teams
+[← Back to Home](../index.html){.backlink}
+---
 
-*Team notes to follow.*
+## Teams & Fixtures Data
 
 ![](images/odds.png){fig-alt="Premier League betting odds" width="100%" loading="lazy"}
 
@@ -17,8 +32,6 @@ format:
 ![](images/defending.png){fig-alt="Premier League team defending statistics" width="100%" loading="lazy"}
 
 ![](images/points.png){fig-alt="Premier League team points" width="100%" loading="lazy"}
-
-*Fixture notes to follow.*
 
 ![](images/matchforecasts.png){fig-alt="Premier League match forecasts" width="100%" loading="lazy"}
 
@@ -38,9 +51,8 @@ format:
 
 ![](images/worstteam_points.png){fig-alt="Lowest-scoring teams for fantasy points" width="100%" loading="lazy"}
 
-## Players
+## Players Data
 
-*Player notes to follow.*
 
 ![](images/fpl_xg_last6gw.png){fig-alt="Expected goals and expected goals conceded over the last six gameweeks" width="100%" loading="lazy"}
 
@@ -82,15 +94,13 @@ format:
 
 ![](images/topvaluefwd.png){fig-alt="Best-value forwards" width="100%" loading="lazy"}
 
-*Expected points notes to follow.*
-
 ![](images/actualexpected.png){fig-alt="Actual and expected player points" width="100%" loading="lazy"}
 
 ![](images/player_xstats.png){fig-alt="Player expected statistics" width="100%" loading="lazy"}
 
 ![](images/greatexpectations.png){fig-alt="Player expectations" width="100%" loading="lazy"}
 
-![](images/haulsprobW.png){fig-alt="Estimated chances of an FPL haul" width="100%" loading="lazy"}
+![](images/hauls_probW.png){fig-alt="Estimated chances of an FPL haul" width="100%" loading="lazy"}
 
 ![](images/doubledigits.png){fig-alt="Double-digit FPL scores" width="100%" loading="lazy"}
 
